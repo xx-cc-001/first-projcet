@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>世界时间查看器</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>🌍 世界时间</h1>
+    <button id="theme-toggle" class="icon-btn" title="切换主题">
+      <span id="theme-icon">🌙</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="search-section">
+      <div class="search-box">
+        <input type="text" id="search-input" placeholder="搜索城市..." autocomplete="off">
+        <div id="search-results" class="search-results hidden"></div>
+      </div>
+    </section>
+
+    <section class="clocks-section">
+      <div id="clocks-grid" class="clocks-grid"></div>
+      <p id="empty-hint" class="empty-hint hidden">点击搜索栏添加城市</p>
+    </section>
+
+    <section class="compare-section">
+      <h2>时区对比</h2>
+      <div class="compare-controls">
+        <label for="compare-date">参考日期：</label>
+        <input type="date" id="compare-date">
+        <label for="compare-slider">时间：</label>
+        <input type="range" id="compare-slider" min="0" max="1439" value="720" step="15">
+        <span id="compare-time-display">12:00</span>
+      </div>
+      <div id="compare-grid" class="compare-grid"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
